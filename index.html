@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://rsms.me/">
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <title>Device Shop Checkout</title>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <h1 class="title">Checkout</h1>
+            <span class="cart-counter">3 ITEMS</span>
+        </div>
+        <div class="container">
+            <div class="cart-box">
+                <ul class="cart-list">
+                    <li class="cart-list__item list-item">
+                        <div class="list-item__img-box">
+                            <img class="list-item__img" src="./img/Gold@2x.png" alt="Iphone 12 pro">
+                        </div>
+                        <div class="list-item__description">
+                            <h2 class="list-item__name">iPhone 12 Pro</h2>
+                            <span class="list-item__price">$999.00</span>
+                            <span class="list-item__property">Golden</span>
+                            <span class="list-item__quantity">x 1</span>
+                            <img class="close" src="./img/close-icon.svg" alt="" aria-hidden="true">
+                        </div>
+                    </li>
+                    <li class="cart-list__item list-item">
+                        <div class="list-item__img-box">
+                            <img class="list-item__img" src="./img/Apple-watchx2.png" alt="Apple watch">
+                        </div>
+                        <div class="list-item__description">
+                            <h2 class="list-item__name">Apple Watch</h2>
+                            <span class="list-item__price">$399.00</span>
+                            <span class="list-item__property">Blue</span>
+                            <span class="list-item__quantity">x 1</span>
+                            <img class="close" src="./img/close-icon.svg" alt="" aria-hidden="true">
+                        </div>
+                    </li>
+                    <li class="cart-list__item list-item">
+                        <div class="list-item__img-box">
+                            <img class="list-item__img" src="./img/iMac@2x.png" alt="iMac">
+                        </div>
+                        <div class="list-item__description">
+                            <h2 class="list-item__name">iMac</h2>
+                            <span class="list-item__price">$1199.00</span>
+                            <span class="list-item__property">Green</span>
+                            <span class="list-item__quantity">x 1</span>
+                            <img class="close" src="./img/close-icon.svg" alt="" aria-hidden="true">
+                        </div>
+                    </li>
+                </ul>
+                <div class="coupon-box">
+                    <input type="text" placeholder="Enter coupon code">
+                    <button>Apply Coupon</button>
+                </div>
+                <ul class="price-box">
+                    <li class="price-box__item">
+                        <span>Sub total</span>
+                        <span>$2597.00</span>
+                    </li>
+                    <li class="price-box__item">
+                        <span>Tax</span>
+                        <span>$623.28</span>
+                    </li>
+                    <li class="price-box__item">
+                        <span>Total</span>
+                        <span>$3220.28</span>
+                    </li>
+                </ul>
+            </div>
+            <form class="form-box" action="#">
+                <fieldset>
+                    <legend class="form-title">Contact Information</legend>
+                    <div class="input-box">
+                        <label class="input-box__item">
+                            First & Last name
+                            <input type="text" placeholder="Enter first & last name">
+                        </label>
+                        <label class="input-box__item">
+                            Email Address
+                            <input type="email" placeholder="Enter email address">
+                        </label>
+                        <label class="input-box__item">
+                            Country
+                            <select name="" id="">
+                                <option value="" selected>Finland</option>
+                            </select>
+                        </label>
+                        <label class="input-box__item">
+                            Postal Code
+                            <input type="email" placeholder="00270">
+                        </label>
+                    </div>
+                    <button class="form-btn" type="submit">Continue</button>
+                </fieldset>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

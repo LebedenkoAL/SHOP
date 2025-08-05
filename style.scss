@@ -1,0 +1,189 @@
+@import "./reset.scss";
+$color-white: #ffffff;
+$color-black: #1D1D1F;
+$color-gray: #394150;
+$color-light-gray: #E5E7EB;
+$bg-color: #F3F4F6;
+$border-color: #D2D5DA;
+$text-styles: (
+  heading: (
+    font-size: 1.5rem,
+    font-weight: 700,
+    color: $color-black,
+  ),
+  body: (
+    font-size: 1rem,
+    font-weight: 400,
+    color: $color-gray,
+  ),
+);
+@mixin text-format($type) {
+  font-size: map-get(map-get($text-styles, $type), font-size);
+  font-weight: map-get(map-get($text-styles, $type), font-weight);
+  color: map-get(map-get($text-styles, $type), color);
+}
+.wrapper {
+    min-height: 100vh;
+    min-width: 100%;
+    background-color: $bg-color;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    background-image: url(../img/background-image.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+.title {
+    @include text-format(heading);
+    color: $color-white;
+    margin-right: 1rem
+}
+.cart-counter {
+    @include text-format(body);
+    color: $color-white;
+    padding: 4px 12px;
+    background-color: $color-black;
+    border-radius: 1rem;
+}
+.container {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    margin: 0 40px;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0px 4px 4px -1px rgba(17, 23, 41, 0.05);
+}
+.cart-box {
+    background-color: $color-light-gray;
+    padding: 32px;
+    min-width: 50%;
+}
+.cart-list {
+    display: grid;
+    grid-template-rows: auto;
+    row-gap: 26px;
+    margin-bottom: 24px;
+    &::after {
+        content: "";
+        display: block;
+        min-width: 100%;
+        border-bottom: 1px solid $border-color;
+    }
+}
+.list-item {
+    @include text-format(body);
+    display: flex;
+    &__img-box {
+        border-radius: 0.5rem;
+        border: 1px solid $border-color;
+        background-color: $bg-color;
+        margin-right: 26px;
+        max-width: 100px;
+        max-height: 100px;
+        padding: 1rem;
+    }
+    &__img {
+        max-width: 100%;
+        max-height: 100%;
+    }
+    &__description {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+        width: 100%;
+        position: relative;
+    }
+    &__name, &__price {
+        color: $color-black;
+        font-weight: 600;
+    }
+    &__property{
+        grid-column: span 2;
+        font-weight: 500
+    }
+}
+.coupon-box {
+    @include text-format(body);
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    input {
+        background-color: $color-white;
+        padding: 16px;
+        border-radius: 0.5rem;
+        margin-right: 8px;
+    }
+    button {
+        color: $color-white;
+        background-color: $color-black;
+        padding: 16px;
+        border-radius: 0.5rem;
+    }
+}
+.price-box {
+    display: grid;
+    grid-template-rows: auto;
+    row-gap: 12px;
+    &__item {
+        @include text-format(body);
+        font-weight: 600;
+        display: flex;
+        justify-content: space-between;
+        &:last-child {
+            @include text-format(body);
+            color: $color-black;
+            font-weight: 600;
+        }
+    }
+
+}
+.form-box {
+    padding: 32px;
+    background-color: $color-white;
+    min-width: 50%;
+}
+.form-title{
+    @include text-format(body);
+    color: $color-black;
+    font-weight: 600;
+    margin-bottom: 32px
+}
+.input-box {
+    @include text-format(body);
+    font-weight: 500;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    row-gap: 28px;
+    column-gap: 24px;
+    margin-bottom: 28px;
+    &__item {
+        display: flex;
+        flex-direction: column;
+        input, select {
+            margin-top: 12px;
+            padding: 1rem;
+            border: 1px solid $border-color;
+            border-radius: 0.5rem;
+            background-color: $bg-color;
+            color: $color-gray;
+        }
+        &:nth-child(1),&:nth-child(2) {
+            grid-column: span 2;
+        }
+    }
+}
+.form-btn {
+    @include text-format(body);
+    color: $color-white;
+    background-color: $color-black;
+    padding: 16px;
+    border-radius: 0.5rem;
+    min-width: 100%;
+}
